@@ -1,0 +1,163 @@
+/* Main App */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  
+}
+
+/* Dashboard */
+
+.dashboard {
+  width: 900px;
+  padding: 30px 20px;
+}
+
+.dashboard button , .app-container button {
+  width: 225px;
+  padding: 14px;
+  margin : 15px;
+  background-color: #2563EB;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  text-align: center;
+  cursor: pointer;
+}
+
+.dashboard button:hover {
+  background-color: #475569;
+}
+
+/* Main Content */
+
+.main-content {
+  flex: 1;
+  padding: 40px;
+}
+
+.main-content h2 {
+  color: #334155;
+}
+
+.app-container {
+  min-height: 100vh;
+  background-color: #f3f4f6;
+  padding: 40px 20px;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+.app-container h1 {
+  color: #1f2937;
+  margin-bottom: 40px;
+}
+
+/* Components Layout */
+
+.components-container {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+/* Card */
+
+.card {
+  margin: auto;
+  background-color: white;
+  width: 750px;
+  padding: 30px;
+  align-items: center;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  box-sizing: border-box;
+}
+
+.card h2 {
+  color: #374151;
+  margin-bottom: 25px;
+}
+
+/* Counter Value */
+
+.counter-value {
+  font-size: 50px;
+  font-weight: bold;
+  color: #059669;
+  margin: 20px 0;
+}
+
+/* Messages */
+
+.message {
+  color: #dc2626;
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+
+.random-number {
+  font-size: 22px;
+  color: #334155;
+  margin: 30px 0;
+}
+
+/* Buttons */
+
+.button-container {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.increment-btn {
+  background-color: #16a34a;
+}
+
+.decrement-btn {
+  background-color: #dc2626;
+}
+
+.reset-btn {
+  background-color: #6b7280;
+}
+
+.generate-btn {
+  background-color: #2563eb;
+}
+
+/* Button Hover */
+
+button:hover {
+  opacity: 0.85;
+  transform: translateY(-2px);
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+  .main-content{
+    padding: 0px;
+  }
+
+  .card {
+    width: 100%;
+    max-width: 550px;
+    box-sizing: border-box;
+  }
+  
+}
