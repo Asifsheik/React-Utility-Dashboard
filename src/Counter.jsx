@@ -20,15 +20,15 @@ function Counter() {
 
             <div className="button-container">
 
-                <button onClick={() => {setnum(num + 1),setmsg("")}} className="increment-btn">
+                <button onClick={() => {setnum(prev => prev+1),setmsg("")}} className="increment-btn">
                     Increment
                 </button>
 
-                <button onClick={() => num == 0 ? setmsg("Minimum limit Reached") : setnum(num - 1)} className="decrement-btn">
+                <button onClick={() => num == 0 ? setmsg("Minimum limit Reached") : setnum(prev => prev-1)} className="decrement-btn">
                     Decrement
                 </button>
 
-                <button onClick={() => {setnum(0),setmsg("")}} className="reset-btn">
+                <button onClick={() => {setnum(prev=>prev*0),setmsg("")}} className="reset-btn">
                     Reset
                 </button>
 
